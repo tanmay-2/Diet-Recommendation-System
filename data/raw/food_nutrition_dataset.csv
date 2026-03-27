@@ -1,0 +1,19 @@
+Food_Item,Dietary_Type,Goal,Category,Calories,Protein,Carbs,Fats
+Oats Bowl,Vegetarian,Weight Loss,Breakfast,220,11,35,5
+Paneer Salad,Vegetarian,Weight Loss,Lunch,280,18,14,16
+Moong Chilla,Vegetarian,Weight Loss,Dinner,250,13,28,8
+Greek Yogurt Bowl,Vegetarian,Weight Management,Breakfast,260,15,24,9
+Veg Brown Rice Plate,Vegetarian,Weight Management,Lunch,420,14,58,12
+Tofu Stir Fry,Vegetarian,Weight Management,Dinner,390,20,26,18
+Peanut Banana Smoothie,Vegetarian,Weight Gain,Breakfast,430,17,48,19
+Paneer Rice Bowl,Vegetarian,Weight Gain,Lunch,560,24,62,22
+Soy Chunk Curry,Vegetarian,Weight Gain,Dinner,520,29,34,24
+Boiled Eggs,Non-Vegetarian,Weight Loss,Breakfast,180,14,2,11
+Grilled Chicken Salad,Non-Vegetarian,Weight Loss,Lunch,290,31,10,13
+Fish Soup,Non-Vegetarian,Weight Loss,Dinner,240,22,8,12
+Egg Sandwich,Non-Vegetarian,Weight Management,Breakfast,320,17,27,14
+Chicken Rice Plate,Non-Vegetarian,Weight Management,Lunch,470,28,45,18
+Grilled Fish,Non-Vegetarian,Weight Management,Dinner,410,30,9,21
+Chicken Peanut Wrap,Non-Vegetarian,Weight Gain,Breakfast,480,26,38,24
+Beef Rice Bowl,Non-Vegetarian,Weight Gain,Lunch,650,35,54,28
+Salmon Pasta,Non-Vegetarian,Weight Gain,Dinner,610,33,49,27

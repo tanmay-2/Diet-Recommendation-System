@@ -1,0 +1,11 @@
+plan_name,diet_type,goal,daily_calories,protein_g,recommended_for_age_group
+Green Balance Cut,vegetarian,weight_loss,1500,70,adult
+Lean Veg Reset,vegetarian,weight_loss,1650,85,middle_age
+Plant Power Bulk,vegan,muscle_gain,2500,120,adult
+Classic Protein Build,non_vegetarian,muscle_gain,2700,140,adult
+Steady Life Veg,vegetarian,maintenance,2000,80,adult
+Active Vegan Balance,vegan,maintenance,2100,75,middle_age
+Senior Light Veg,vegetarian,weight_loss,1400,65,senior
+Teen Growth Plate,non_vegetarian,muscle_gain,2800,135,teen
+Everyday Fit Mixed,non_vegetarian,maintenance,2200,95,adult
+
